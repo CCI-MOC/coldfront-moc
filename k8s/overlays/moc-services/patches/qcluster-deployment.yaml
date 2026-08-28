@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: coldfront-qcluster-deployment
+spec:
+  template:
+    spec:
+      containers:
+      - name: coldfront-qcluster
+        image: ghcr.io/cci-moc/coldfront-moc:v0.7.3
+        envFrom:
+        - configMapRef:
+            name: coldfront-configmap
+        - secretRef:
+            name: coldfront-secrets

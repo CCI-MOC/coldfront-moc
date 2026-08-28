@@ -1,0 +1,14 @@
+commonLabels:
+  app: coldfront
+resources:
+  - ../../base
+  - configmap.yaml
+  - ingress.yaml
+  - secrets.yaml
+patchesStrategicMerge:
+  - patches/coldfront-service.yaml
+  - patches/deployment.yaml
+  - patches/qcluster-deployment.yaml
+  - patches/static-files-deployment.yaml
+  - patches/static-files-service.yaml
+namespace: coldfront
