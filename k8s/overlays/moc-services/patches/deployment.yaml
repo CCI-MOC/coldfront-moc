@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: coldfront-deployment
+spec:
+  template:
+    spec:
+      containers:
+      - name: coldfront
+        image: ghcr.io/knikolla/coldfront-moc:initial_moc2
+        envFrom:
+        - configMapRef:
+            name: coldfront-configmap
+        - secretRef:
+            name: coldfront-secrets

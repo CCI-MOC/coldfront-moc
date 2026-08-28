@@ -10,7 +10,7 @@ from coldfront.config.core import ALLOCATION_ATTRIBUTE_VIEW_LIST
 NERC_STD_PLUGIN_CONFIGS = [
     'coldfront_plugin_api.config',
     'coldfront_plugin_cloud.config',
-    'coldfront_plugin_keycloak_usersearch',
+    'coldfront_plugin_keycloak_usersearch.config',
 ]
 
 NERC_ENV_PLUGIN_CONFIGS = ENV.list('NERC_ENV_PLUGIN_CONFIGS', default=[])
